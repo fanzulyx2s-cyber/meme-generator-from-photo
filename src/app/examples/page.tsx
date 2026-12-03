@@ -26,6 +26,25 @@ export default function ExamplesPage() {
       <Image src={`/assets/case-gallery/${example.image}`} alt={example.alt} width={1000} height={1000} className="aspect-square w-full object-contain" />
       <div className="p-5"><p className="text-xs font-black tracking-widest text-zinc-500">{example.category}</p><h3 className="mt-2 text-xl font-black">{example.title}</h3><p className="mt-2 min-h-12 text-zinc-600">{example.description}</p>{example.generated && <p className="mt-2 text-sm text-zinc-500">AI-generated example featuring a fictional person.</p>}<Link href="/#generator" className="mt-5 inline-flex rounded-full bg-zinc-950 px-5 py-3 text-sm font-bold text-white">Make your own meme</Link></div>
     </article>)}</div>
-    <section className="mt-12 rounded-[2rem] bg-[#dff7ff] p-6 md:p-8"><h2 className="text-2xl font-black">Make it yours in three steps</h2><p className="mt-3 text-zinc-700">Choose a photo, add your own caption and stickers, then preview and download your meme.</p><Link href="/#generator" className="mt-5 inline-flex rounded-full bg-[#ffde59] px-5 py-3 font-bold text-zinc-950">Start creating</Link></section>
+    <section className="mt-12 rounded-[2rem] bg-[#dff7ff] p-6 md:p-8" aria-labelledby="how-to-create">
+      <p className="text-sm font-black uppercase tracking-widest text-zinc-600">Simple to make</p>
+      <h2 id="how-to-create" className="mt-2 text-2xl font-black md:text-3xl">Make your own meme in three steps</h2>
+      <ol className="mt-6 grid gap-4 md:grid-cols-3">
+        {[
+          { number: "01", title: "Choose a photo", text: "Select a JPG, PNG or WEBP image from your device." },
+          { number: "02", title: "Make it funny", text: "Add your own top and bottom text, then place an emoji or sticker." },
+          { number: "03", title: "Preview and download", text: "Choose a format, check your meme and download it as a PNG." },
+        ].map((step) => <li key={step.number} className="rounded-3xl border border-black/10 bg-white p-5 shadow-sm"><span className="inline-flex rounded-full bg-[#ffde59] px-3 py-1 text-sm font-black">{step.number}</span><h3 className="mt-4 text-xl font-black">{step.title}</h3><p className="mt-2 leading-7 text-zinc-700">{step.text}</p></li>)}
+      </ol>
+      <Link href="/#generator" className="mt-6 inline-flex rounded-full bg-zinc-950 px-6 py-3 font-bold text-white">Start creating</Link>
+    </section>
+    <section className="mt-8 rounded-[2rem] border border-black/10 bg-white p-6 md:p-8" aria-labelledby="example-ideas">
+      <h2 id="example-ideas" className="text-2xl font-black">Try these ideas with your own photo</h2>
+      <div className="mt-5 grid gap-4 md:grid-cols-2">
+        <article className="rounded-3xl bg-[#fff7e8] p-5"><h3 className="text-lg font-black">Meeting reaction</h3><p className="mt-2 leading-7 text-zinc-700">Choose a reaction photo, add a short meeting joke, then place a small 🤔 sticker beside the person.</p></article>
+        <article className="rounded-3xl bg-[#fce9f2] p-5"><h3 className="text-lg font-black">Funny pet moment</h3><p className="mt-2 leading-7 text-zinc-700">Choose a pet photo, give its expression a punchline and add a sticker without covering its face.</p></article>
+      </div>
+      <p className="mt-4 text-sm text-zinc-600">These are ideas to recreate in the editor; the button opens a blank editor rather than applying a template.</p>
+    </section>
   </main>;
 }
