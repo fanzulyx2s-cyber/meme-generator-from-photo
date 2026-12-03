@@ -399,6 +399,15 @@ export default function Home() {
             </div>
           </section>
 
+          <section className="rounded-[2.5rem] border border-black/10 bg-white p-5 shadow-sm md:p-8">
+            <div className="flex flex-wrap items-end justify-between gap-4"><div><p className="text-sm font-black uppercase tracking-widest text-zinc-500">Meme inspiration</p><h2 className="mt-2 text-3xl font-black tracking-tight md:text-4xl">See what you can create</h2></div><Link href="/examples" className="rounded-full bg-zinc-950 px-5 py-3 text-sm font-black text-white">View all examples</Link></div>
+            <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">{[
+              ["christmas-gift.png", "Holiday surprises", "Friends laughing at a Christmas gift"],
+              ["corgi.png", "Pets with personality", "Corgi with a playful caption"],
+              ["meeting.png", "Everyday work moments", "Fictional person in a meeting"],
+            ].map(([file, title, alt]) => <Link href="/examples" key={file} className="overflow-hidden rounded-2xl border border-black/10 bg-[#fffaf3] transition hover:shadow-md"><Image src={`/assets/case-gallery/${file}`} alt={alt} width={1000} height={1000} className="aspect-square w-full object-contain" /><p className="p-4 font-black">{title}</p></Link>)}</div>
+          </section>
+
           <section>
             <div className="rounded-[2.5rem] bg-[#eaf9ff] p-5 md:p-8">
               <div className="mb-6 max-w-2xl">
