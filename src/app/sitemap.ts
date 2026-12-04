@@ -10,6 +10,7 @@ const pages: Array<{
   priority: number;
 }> = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
+  { path: "/examples", changeFrequency: "monthly", priority: 0.8 },
   { path: "/photo-reaction-meme-maker", changeFrequency: "monthly", priority: 0.8 },
   { path: "/no-watermark-meme-maker", changeFrequency: "monthly", priority: 0.8 },
   { path: "/how-to-make-a-meme-from-a-photo", changeFrequency: "monthly", priority: 0.8 },
