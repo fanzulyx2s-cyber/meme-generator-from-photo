@@ -17,11 +17,11 @@ const examples = [
 
 const tutorialSteps = [
   { title: "Choose your photo", text: "In the editor, select Choose image and pick a JPG, PNG or WEBP from your device.", alt: "The Choose image button in the meme editor" },
-  { title: "Optionally try AI captions", text: "After choosing a photo, select Generate AI Captions to get ideas. You can also write your own text or use a preset instead.", alt: "A kitten photo in the editor and the Generate AI Captions button" },
-  { title: "Choose a style and generate", text: "If using AI, choose a caption style, complete the human verification when prompted, and select Generate 5 Captions. Follow the on-screen consent instructions before sending a photo for AI processing.", alt: "AI caption style choices, human verification and Generate 5 Captions button" },
+  { title: "Optionally try AI captions", text: "After choosing a photo, select Generate AI Captions to get ideas. Review the photo-processing notice and select Continue With AI if you agree. You can also write your own text or use a preset instead.", alt: "A kitten photo in the editor and the Generate AI Captions button" },
+  { title: "Choose a style and generate", text: "If using AI, choose a caption style, complete the human verification when prompted, and select Generate 5 Captions.", alt: "AI caption style choices, human verification and Generate 5 Captions button" },
   { title: "Pick a caption", text: "Review the suggestions and select Use This Caption on the one you like. You can edit the text afterwards.", alt: "A list of suggested captions with the Use This Caption button" },
   { title: "Add stickers", text: "Choose an emoji or a seasonal sticker, then position, resize or rotate it in the preview. You can add as many as suit your picture.", alt: "Emoji and seasonal sticker choices in the editor" },
-  { title: "Preview and download", text: "Check your photo, text and stickers in the live preview, then select Download PNG. Free exports have a browser-based limit and include a watermark.", alt: "The finished kitten meme and Download PNG button" },
+  { title: "Preview and download", text: "Check your photo, text and stickers in the live preview, then select Download PNG. The free version includes two watermarked PNG exports per browser.", alt: "The finished kitten meme and Download PNG button" },
 ];
 
 export default function ExamplesPage() {
