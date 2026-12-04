@@ -15,6 +15,15 @@ const examples = [
   { image: "quick-question.webp", category: "WORK", title: "One quick question", description: "The message that arrives just as you're about to log off.", alt: "Fictional office worker reacting to a last-minute question", generated: true },
 ];
 
+const tutorialSteps = [
+  { title: "Choose your photo", text: "In the editor, select Choose image and pick a JPG, PNG or WEBP from your device.", alt: "The Choose image button in the meme editor" },
+  { title: "Optionally try AI captions", text: "After choosing a photo, select Generate AI Captions to get ideas. You can also write your own text or use a preset instead.", alt: "A kitten photo in the editor and the Generate AI Captions button" },
+  { title: "Choose a style and generate", text: "If using AI, choose a caption style, complete the human verification when prompted, and select Generate 5 Captions. Follow the on-screen consent instructions before sending a photo for AI processing.", alt: "AI caption style choices, human verification and Generate 5 Captions button" },
+  { title: "Pick a caption", text: "Review the suggestions and select Use This Caption on the one you like. You can edit the text afterwards.", alt: "A list of suggested captions with the Use This Caption button" },
+  { title: "Add stickers", text: "Choose an emoji or a seasonal sticker, then position, resize or rotate it in the preview. You can add as many as suit your picture.", alt: "Emoji and seasonal sticker choices in the editor" },
+  { title: "Preview and download", text: "Check your photo, text and stickers in the live preview, then select Download PNG. Free exports have a browser-based limit and include a watermark.", alt: "The finished kitten meme and Download PNG button" },
+];
+
 export default function ExamplesPage() {
   return <div className="min-h-screen bg-[#fff6e8] text-zinc-950"><SiteHeader /><main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
     <div className="rounded-[2.5rem] bg-gradient-to-br from-[#fff7e8] via-[#ffe7ef] to-[#dff7ff] p-6 md:p-10">
@@ -39,6 +48,19 @@ export default function ExamplesPage() {
         ].map((step) => <li key={step.number} className="rounded-3xl border border-black/10 bg-white p-5 shadow-sm"><span className="inline-flex rounded-full bg-[#ffde59] px-3 py-1 text-sm font-black">{step.number}</span><h3 className="mt-4 text-xl font-black">{step.title}</h3><p className="mt-2 leading-7 text-zinc-700">{step.text}</p></li>)}
       </ol>
       <Link href="/#generator" className="mt-6 inline-flex rounded-full bg-zinc-950 px-6 py-3 font-bold text-white">Start creating</Link>
+    </section>
+    <section className="mt-8 rounded-[2rem] border border-black/10 bg-white p-6 md:p-8" aria-labelledby="illustrated-guide">
+      <p className="text-sm font-black uppercase tracking-widest text-zinc-600">Illustrated walkthrough</p>
+      <h2 id="illustrated-guide" className="mt-2 text-2xl font-black md:text-3xl">See how to make a photo meme</h2>
+      <p className="mt-3 max-w-3xl leading-7 text-zinc-700">Follow this example from photo to finished meme. AI captions are optional; you can create a meme with your own words too.</p>
+      <ol className="mt-6 space-y-8">
+        {tutorialSteps.map((step, index) => <li key={step.title} className="overflow-hidden rounded-3xl border border-black/10 bg-[#fffaf2]">
+          <div className="p-5 sm:p-6"><span className="inline-flex rounded-full bg-[#ffde59] px-3 py-1 text-sm font-black">{String(index + 1).padStart(2, "0")}</span><h3 className="mt-3 text-xl font-black">{step.title}</h3><p className="mt-2 max-w-3xl leading-7 text-zinc-700">{step.text}</p></div>
+          <a href={`/assets/how-to/step-${index + 1}.webp`} target="_blank" rel="noopener noreferrer" aria-label={`Open larger image: ${step.alt}`} className="block border-t border-black/10 focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-[-4px] focus-visible:outline-black"><Image src={`/assets/how-to/step-${index + 1}.webp`} alt={step.alt} width={1445} height={945} sizes="(min-width: 1280px) 1150px, 95vw" className="h-auto w-full" /></a>
+          <p className="px-5 py-3 text-sm text-zinc-600">Select the image to view it larger.</p>
+        </li>)}
+      </ol>
+      <Link href="/#generator" className="mt-6 inline-flex rounded-full bg-zinc-950 px-6 py-3 font-bold text-white">Try it yourself</Link>
     </section>
     <section className="mt-8 rounded-[2rem] border border-black/10 bg-white p-6 md:p-8" aria-labelledby="example-ideas">
       <h2 id="example-ideas" className="text-2xl font-black">Try these ideas with your own photo</h2>
