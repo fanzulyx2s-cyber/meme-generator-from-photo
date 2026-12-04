@@ -52,7 +52,7 @@ export default function ExamplesPage() {
     <section className="mt-8 rounded-[2rem] border border-black/10 bg-white p-6 md:p-8" aria-labelledby="illustrated-guide">
       <p className="text-sm font-black uppercase tracking-widest text-zinc-600">Illustrated walkthrough</p>
       <h2 id="illustrated-guide" className="mt-2 text-2xl font-black md:text-3xl">See how to make a photo meme</h2>
-      <p className="mt-3 max-w-3xl leading-7 text-zinc-700">Follow this example from photo to finished meme. AI captions are optional; you can create a meme with your own words too.</p>
+      <p className="mt-3 max-w-3xl leading-7 text-zinc-700">Follow this example from photo to finished meme. AI captions are optional; you can create a meme with your own words too. The screenshots show a watermark-free Creator example; free exports include a watermark.</p>
       <ol className="mt-6 space-y-8">
         {tutorialSteps.map((step, index) => <li key={step.title} className="overflow-hidden rounded-3xl border border-black/10 bg-[#fffaf2]">
           <div className="p-5 sm:p-6"><span className="inline-flex rounded-full bg-[#ffde59] px-3 py-1 text-sm font-black">{String(index + 1).padStart(2, "0")}</span><h3 className="mt-3 text-xl font-black">{step.title}</h3><p className="mt-2 max-w-3xl leading-7 text-zinc-700">{step.text}</p></div>
